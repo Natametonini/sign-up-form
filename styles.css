@@ -1,0 +1,85 @@
+/* PRE SETTINGS */ 
+
+:root {
+    --input-border-color: #E5E7EB;
+    --button-main-color: #596D48;
+    --left-side-size: 35vw;
+}
+
+
+@font-face {
+    font-family: 'norse';
+    src: 
+        url("./fonts/norse-webfont.woff2") format("woff2"),
+        url("./fonts/norse-webfont.woff") format("woff");
+}
+
+body {
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* LEFT-SIDE */
+
+.img-container {
+    position: relative;
+}
+
+.bg-img {
+    width: var(--left-side-size);
+    object-fit: cover;
+}
+
+.logo {
+    background-color: hsla(0, 0%, 0%, 0.5);
+
+    position: absolute;
+    top: 20%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: var(--left-side-size);
+    height: 20%;
+}
+
+.logo-name {
+    font-family: 'norse';
+    font-size: 8rem;
+    font-weight: bold;
+
+    color: white;
+}
+
+.logo-img {
+    width: auto;
+    height: 10rem;
+}
+
+.author {
+    position: absolute;
+    bottom: 2%;
+    
+    left:50%;
+    transform:translateX(-50%);
+
+    color: white;
+}
+
+.author a {
+    text-decoration-color: white;
+    color: white;
+}
+
+.author a:hover {
+    text-decoration-color:rgb(79, 243, 9);
+    color: rgb(79, 243, 9);
+}
+
+
+/* RIGHT SIDE */
