@@ -4,7 +4,7 @@
     --input-border-color: #E5E7EB;
     --button-main-color: #596D48;
 
-    --left-side-size: 35vw;
+    --left-side-size: 687px;
 
     --section-bg-color: #f5f5f5;
 }
@@ -34,7 +34,8 @@ body {
 
 .bg-img {
     width: var(--left-side-size);
-    object-fit: cover;
+    height: 100vh;
+    margin-bottom: 0;
 }
 
 .logo {
@@ -87,11 +88,13 @@ body {
 
 /* RIGHT SIDE */
 
-.first-section {
-    padding: 120px 30px 50px 50px;
-    background-color: var(--section-bg-color);
-
+.right-column {
     width: 100vw;
+}
+
+.first-section {
+    padding: 120px 0px 50px 50px;
+    background-color: var(--section-bg-color);
 }
 
 .header-text {
@@ -102,7 +105,7 @@ body {
 }
 
 .second-section {
-    padding: 5px 50px 50px 50px;
+    padding: 5px 50px 10px 50px;
 
     box-shadow: 
         5px 5px 5px #e9e6e6,
@@ -120,7 +123,37 @@ body {
 .right-form-section {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+}
+
+input {
+    margin-bottom: 25px;
+    padding: 2px 10px;
+
+    width: 15vw;
+    height: 2.5vh;
+
+    border: 1px solid var(--input-border-color);
+    border-radius: 2px;
+
+    background-color: #f9f9f9;
+}
+
+input:focus {
+    border-color: blue;
+    box-shadow: 2px 2px 2px #E5E7EB;
+}
+
+input[type="password"]:user-invalid {
+    border-color: red;
+}
+
+label {
+    color: #676666;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    margin: 2px;
 }
 
 button {
@@ -139,7 +172,7 @@ button {
 }
 
 .login {
-    padding: 30px;
+    padding: 0px 30px;
     font-size: 18px;
 }
 
